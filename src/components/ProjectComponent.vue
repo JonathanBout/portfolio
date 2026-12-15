@@ -150,7 +150,7 @@ const projectName = computed(() => {
         }
     }
 
-    * + & {
+    & + & {
         border-top: 1px solid var(--color-text);
         margin-top: 20px;
         padding-top: 10px;
